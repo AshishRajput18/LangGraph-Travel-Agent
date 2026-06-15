@@ -139,16 +139,17 @@ graph.add_edge("final_agent", END)
 
 
 # Persistent connection so both CLI and Streamlit can share the compiled app
-_conn = psycopg.connect(
-    DATABASE_URL,
-    autocommit=True
-)
+# _conn = psycopg.connect(
+#     DATABASE_URL,
+#     autocommit=True
+# )
 
-checkpointer = PostgresSaver(_conn)
-checkpointer.setup()
+# checkpointer = PostgresSaver(_conn)
+# checkpointer.setup()
 
-app = graph.compile(checkpointer=checkpointer)
-
+# app = graph.compile(checkpointer=checkpointer)
+# Compile graph without memory
+app = graph.compile()
 
 if __name__ == "__main__":
     config = {

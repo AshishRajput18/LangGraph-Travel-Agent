@@ -1,5 +1,4 @@
 langgraph
-langgraph-checkpoint-postgres
 
 langchain
 langchain-openai
@@ -7,8 +6,6 @@ langchain-groq
 langchain-community
 langchain-tavily
 
-psycopg[binary]
-psycopg_pool
 
 python-dotenv
 tavily-python
